@@ -8,7 +8,7 @@ const UserSchema = mongoose.Schema({
     privateKey: String,
     publicKey: String
 });
-const userModel = mongoose.Model("users", UserSchema);
+const userModel = mongoose.model("users", UserSchema);
 module.exports = {
     userModel
 }
